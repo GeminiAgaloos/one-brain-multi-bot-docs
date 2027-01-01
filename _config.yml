@@ -1,0 +1,21 @@
+title: One Brain Multi-Bot Business Documentation
+description: Zero-PII interlinked reference for One Brain + Multi-Bot autonomous business architecture, spend controls, forensic benchmarks, 5-bot starter cashflow, and 2027 expansion playbooks.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - GEMINI.md
+  - llms.txt
+  - llms-full.txt
+  - .agents
+  - scripts
+  - "*.bak"
+  - "*.tmp"
+  - "*.log"
